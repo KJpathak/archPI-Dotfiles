@@ -1,0 +1,156 @@
+* {
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 17px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    border: none;
+}
+
+/* ── Workspaces ── */
+#workspaces {
+    background: rgba(10, 10, 20, 0.88);
+    border: 1px solid rgba(239, 57, 70, 0.35);
+    border-radius: 12px;
+    margin: 5px 3px 5px 8px;
+    padding: 0 4px;
+}
+
+#workspaces button {
+    padding: 0 7px;
+    color: #aaaaaa;
+    border-radius: 8px;
+    margin: 2px;
+    font-size: 19px;
+    background: transparent;
+    border: none;
+}
+
+#workspaces button.active {
+    color: #EF3946;
+    background: rgba(239, 57, 70, 0.18);
+    border-bottom: 2px solid #EF3946;
+}
+
+#workspaces button:hover {
+    background: rgba(239, 57, 70, 0.12);
+    color: #ff6b6b;
+}
+
+/* ── All individual module pills ── */
+#custom-power,
+#custom-terminal,
+#custom-screenshot,
+#custom-brave,
+#custom-thunar,
+#custom-gcal,
+#custom-netdown,
+#custom-netup,
+#custom-battery,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#temperature,
+#battery,
+#bluetooth,
+#tray,
+#clock,
+#custom-clock {
+    background: rgba(10, 10, 20, 0.88);
+    border: 1px solid rgba(239, 57, 70, 0.35);
+    border-radius: 12px;
+    margin: 5px 3px;
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+/* ── Clock ── */
+#clock, #custom-clock {
+    color: #EF3946;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* ── Power button ── */
+#custom-power {
+    color: #EF3946;
+    font-size: 20px;
+    padding: 0 12px;
+    border-color: rgba(239, 57, 70, 0.6);
+}
+#custom-power:hover {
+    background: rgba(239, 57, 70, 0.25);
+}
+
+/* ── Left launcher icons ── */
+#custom-terminal,
+#custom-screenshot,
+#custom-brave,
+#custom-thunar,
+#custom-gcal {
+    font-size: 20px;
+}
+#custom-terminal:hover,
+#custom-screenshot:hover,
+#custom-brave:hover,
+#custom-thunar:hover,
+#custom-gcal:hover {
+    background: rgba(239, 57, 70, 0.2);
+    border-color: rgba(239, 57, 70, 0.6);
+}
+
+/* ── Network speeds ── */
+#custom-netdown { color: #50fa7b; }
+#custom-netup { color: #6b9fff; }
+
+/* ── System stats ── */
+#cpu { color: #ff6b6b; }
+#memory { color: #EF3946; }
+
+/* ── Temperature ── */
+#temperature { color: #ffaa00; }
+#temperature.critical {
+    color: #ff0000;
+    background: rgba(255, 0, 0, 0.15);
+    border-color: rgba(255, 0, 0, 0.6);
+    animation: blink 1s infinite;
+}
+
+/* ── Battery ── */
+#battery, #custom-battery { color: #EF3946; }
+#battery.warning { color: #ffaa00; }
+#battery.critical { color: #ff0000; animation: blink 1s infinite; }
+
+/* ── Network ── */
+#network { color: #ff6b6b; }
+
+/* ── Audio ── */
+#pulseaudio { color: #EF3946; }
+#pulseaudio.muted { color: #444466; }
+
+/* ── Bluetooth ── */
+#bluetooth { color: #6b9fff; }
+#bluetooth.connected { color: #6b9fff; }
+#bluetooth.off { color: #444466; }
+
+/* ── Tray ── */
+#tray { padding: 0 8px; }
+
+/* ── Hover for stats ── */
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#network:hover,
+#pulseaudio:hover,
+#bluetooth:hover {
+    background: rgba(239, 57, 70, 0.12);
+    border-color: rgba(239, 57, 70, 0.6);
+}
+
+/* ── Blink animation ── */
+@keyframes blink {
+    to { opacity: 0.3; }
+}

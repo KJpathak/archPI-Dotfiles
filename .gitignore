@@ -1,0 +1,11 @@
+# Never upload these
+**/*passwd*
+**/*secret*
+**/*token*
+**/*key*
+**/*.pem
+**/*.env
+**/id_rsa
+**/id_ed25519
+**/*private*
+.ssh/
